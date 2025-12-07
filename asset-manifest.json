@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/zonzoctech/static/css/main.35e55ffa.css",
+    "main.js": "/zonzoctech/static/js/main.12f3d676.js",
+    "static/js/453.31cb7c13.chunk.js": "/zonzoctech/static/js/453.31cb7c13.chunk.js",
+    "static/media/strategy.svg": "/zonzoctech/static/media/strategy.e1910f995413392f7743f1978dbed5b2.svg",
+    "static/media/support.svg": "/zonzoctech/static/media/support.14dbed8e3bb3cdd7f7dde837ef2e7219.svg",
+    "static/media/discover.svg": "/zonzoctech/static/media/discover.eeafe737999345411ffbd93a3750f063.svg",
+    "index.html": "/zonzoctech/index.html",
+    "static/media/launch.svg": "/zonzoctech/static/media/launch.df7a558ed4a193e1597894001748b693.svg",
+    "main.35e55ffa.css.map": "/zonzoctech/static/css/main.35e55ffa.css.map",
+    "main.12f3d676.js.map": "/zonzoctech/static/js/main.12f3d676.js.map",
+    "453.31cb7c13.chunk.js.map": "/zonzoctech/static/js/453.31cb7c13.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.35e55ffa.css",
+    "static/js/main.12f3d676.js"
+  ]
+}
